@@ -22,7 +22,7 @@ Front-end interaction and UX rules that Claude follows automatically whenever it
 
 Update later with `/plugin marketplace update prugins`.
 
-The rules live in [`plugins/prugin-front/skills/frontend-rules/SKILL.md`](plugins/prugin-front/skills/frontend-rules/SKILL.md). A working demo of every rule is online at **https://lucaslealdev.github.io/prugins/** (source: [`demo.html`](plugins/prugin-front/skills/frontend-rules/demo.html)).
+The rules live in [`plugins/prugin-front/skills/frontend-rules/SKILL.md`](plugins/prugin-front/skills/frontend-rules/SKILL.md). A working demo of every rule is online at **https://lucasleal.dev/prugins/** (source: [`demo.html`](plugins/prugin-front/skills/frontend-rules/demo.html)).
 
 #### Manual install (without the plugin system)
 
