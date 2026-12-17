@@ -1,0 +1,6 @@
+{
+  "name": "prugin-front",
+  "description": "Front-end interaction and UX rules applied automatically when Claude builds web pages, dashboards, systems or HTML artifacts.",
+  "version": "0.1.0",
+  "keywords": ["frontend", "design", "ux", "css", "motion", "html"]
+}
