@@ -2,7 +2,7 @@
   "name": "prugins",
   "description": "A collection of Claude Code plugins.",
   "owner": {
-    "name": "YOUR-NAME"
+    "name": "lucaslealdev"
   },
   "plugins": [
     {
@@ -10,7 +10,7 @@
       "description": "Front-end interaction and UX rules (motion, focus, errors, empty states, destructive actions, menus, modals, lists) applied automatically when Claude builds web pages, dashboards, systems or HTML artifacts.",
       "source": "./plugins/prugin-front",
       "category": "development",
-      "homepage": "https://github.com/YOUR-USER/prugins/tree/main/plugins/prugin-front"
+      "homepage": "https://github.com/lucaslealdev/prugins/tree/main/plugins/prugin-front"
     }
   ]
 }

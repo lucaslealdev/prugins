@@ -7,7 +7,7 @@ A marketplace of Claude Code plugins.
 Inside Claude Code:
 
 ```
-/plugin marketplace add YOUR-USER/prugins
+/plugin marketplace add lucaslealdev/prugins
 ```
 
 ## Plugins
@@ -22,7 +22,7 @@ Front-end interaction and UX rules that Claude follows automatically whenever it
 
 Update later with `/plugin marketplace update prugins`.
 
-The rules live in [`plugins/prugin-front/skills/frontend-rules/SKILL.md`](plugins/prugin-front/skills/frontend-rules/SKILL.md). A working demo of every rule is in [`demo.html`](plugins/prugin-front/skills/frontend-rules/demo.html) (open it in a browser).
+The rules live in [`plugins/prugin-front/skills/frontend-rules/SKILL.md`](plugins/prugin-front/skills/frontend-rules/SKILL.md). A working demo of every rule is online at **https://lucaslealdev.github.io/prugins/** (source: [`demo.html`](plugins/prugin-front/skills/frontend-rules/demo.html)).
 
 #### Manual install (without the plugin system)
 
